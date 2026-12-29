@@ -1,0 +1,6 @@
+{
+  "name": "Plastic-Free School Guide",
+  "description": "A minimalist multi-page static poster guide to plastic-free school habits, daily swaps, and decomposition timelines by CMR School, Kundapally and Oro.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

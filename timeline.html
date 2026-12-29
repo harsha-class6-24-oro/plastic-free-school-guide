@@ -1,0 +1,189 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Decomposition Timeline — Plastic-Free School Guide</title>
+    <meta name="description" content="Interactive animated decomposition bar chart comparing everyday school waste on proportional and linear scales." />
+    <meta property="og:title" content="Decomposition Timeline — Plastic-Free School Guide" />
+    <meta property="og:description" content="See how long common schoolyard items remain in soil and water." />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body data-page="timeline">
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="site-brand" href="index.html">Plastic-Free Guide</a>
+
+        <nav class="site-nav" aria-label="Primary navigation">
+          <a class="nav-link" href="index.html">Home</a>
+          <a class="nav-link" href="swaps.html">Swaps</a>
+          <a class="nav-link" href="timeline.html" aria-current="page">Timeline</a>
+          <a class="nav-link" href="about.html">About</a>
+        </nav>
+
+        <div class="header-action">
+          <a class="btn btn-primary" href="index.html#pledge" data-header-pledge>Take Pledge</a>
+          <button class="mobile-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-drawer" data-menu-toggle>
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+              <path d="M4 7h16M4 12h16M4 17h16" />
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <div class="mobile-drawer" id="mobile-drawer" data-mobile-drawer>
+        <nav aria-label="Mobile navigation">
+          <a class="nav-link" href="index.html">Home</a>
+          <a class="nav-link" href="swaps.html">Swaps</a>
+          <a class="nav-link" href="timeline.html" aria-current="page">Timeline</a>
+          <a class="nav-link" href="about.html">About</a>
+        </nav>
+        <a class="btn btn-primary" href="index.html#pledge" data-header-pledge-mobile>Take Pledge</a>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="page-mast">
+        <div class="container">
+          <div class="meta-line">
+            <span>Chapter 02</span>
+            <span class="meta-sep" aria-hidden="true">·</span>
+            <span>Wall chart broadsheet</span>
+            <span class="meta-sep" aria-hidden="true">·</span>
+            <span>Click any bar for notes</span>
+          </div>
+          <h1 class="page-title">How long does one school item stay behind?</h1>
+          <p class="page-lead">
+            Approximate breakdown times in open outdoor conditions. Switch between the proportional log scale and true linear scale to see the real distance between weeks and centuries.
+          </p>
+        </div>
+      </section>
+
+      <section class="container" aria-label="Timeline controls">
+        <div class="timeline-controls">
+          <div class="filter-tabs" role="group" aria-label="Filter items by material type">
+            <button type="button" class="filter-tab is-active" aria-pressed="true" data-time-filter="all">All 10 items</button>
+            <button type="button" class="filter-tab" aria-pressed="false" data-time-filter="organic">Organic &amp; paper</button>
+            <button type="button" class="filter-tab" aria-pressed="false" data-time-filter="mixed">Lined / mixed</button>
+            <button type="button" class="filter-tab" aria-pressed="false" data-time-filter="plastic">Synthetic plastic</button>
+          </div>
+
+          <div style="display:flex; flex-wrap:wrap; align-items:center; gap:10px;">
+            <div class="filter-tabs" role="group" aria-label="Select chart scale">
+              <button type="button" class="filter-tab is-active" aria-pressed="true" data-scale-mode="log">Log scale</button>
+              <button type="button" class="filter-tab" aria-pressed="false" data-scale-mode="linear">Linear scale</button>
+            </div>
+            <button type="button" class="btn btn-quiet" data-replay-timeline>Replay bars</button>
+          </div>
+        </div>
+      </section>
+
+      <section class="container timeline-chart-wrap" aria-label="Decomposition bar chart">
+        <div class="legend-row">
+          <span class="legend-item"><span class="swatch swatch-organic" aria-hidden="true"></span>Organic &amp; paper</span>
+          <span class="legend-item"><span class="swatch swatch-mixed" aria-hidden="true"></span>Lined / composite</span>
+          <span class="legend-item"><span class="swatch swatch-plastic" aria-hidden="true"></span>Synthetic plastic</span>
+          <span class="legend-item" style="margin-left:auto;" data-scale-caption>Scale: Logarithmic (shows weeks alongside centuries)</span>
+        </div>
+
+        <div class="chart-axis" aria-hidden="true">
+          <span>School item</span>
+          <div class="axis-labels" data-axis-labels>
+            <span>2 wks</span>
+            <span>6 mos</span>
+            <span>5 yrs</span>
+            <span>50 yrs</span>
+            <span>500+ yrs</span>
+          </div>
+          <span style="text-align:right;">Estimate</span>
+        </div>
+
+        <div class="bar-list" id="timeline-bars" data-timeline-list>
+          <div class="swap-empty">Loading decomposition timeline…</div>
+        </div>
+      </section>
+
+      <section class="ruler-section" aria-labelledby="ruler-heading">
+        <div class="container">
+          <div class="meta-line">
+            <span>Perspective ruler</span>
+            <span class="meta-sep" aria-hidden="true">·</span>
+            <span>Linear comparison</span>
+          </div>
+          <h2 class="section-title" id="ruler-heading">Putting 450 years beside a school life</h2>
+
+          <div class="ruler-grid">
+            <div class="ruler-cell">
+              <span class="ruler-val">1 yr</span>
+              <div class="ruler-bar-mini"><span style="width: 2%;"></span></div>
+              <span class="ruler-label">One school year</span>
+              <span class="ruler-note">Paper, peels, and cloth have already begun returning to soil.</span>
+            </div>
+
+            <div class="ruler-cell">
+              <span class="ruler-val">12 yrs</span>
+              <div class="ruler-bar-mini"><span style="width: 5%;"></span></div>
+              <span class="ruler-label">Grade 1 to Grade 12</span>
+              <span class="ruler-note">Wax-lined juice cartons from primary school break down right around graduation.</span>
+            </div>
+
+            <div class="ruler-cell">
+              <span class="ruler-val">75 yrs</span>
+              <div class="ruler-bar-mini"><span style="width: 17%;"></span></div>
+              <span class="ruler-label">One full human lifetime</span>
+              <span class="ruler-note">Foil chip packets tossed during recess can remain visible into retirement age.</span>
+            </div>
+
+            <div class="ruler-cell ruler-cell--accent">
+              <span class="ruler-val">450 yrs</span>
+              <div class="ruler-bar-mini"><span style="width: 100%;"></span></div>
+              <span class="ruler-label">Single-use PET bottle</span>
+              <span class="ruler-note">Outlasts roughly six generations — and leaves microplastics in soil after that.</span>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <p class="footer-credit-title">Plastic-Free School Guide — Equal partnership credit</p>
+        <div class="credit-bar" role="group" aria-label="Footer project credits">
+          <div class="credit-half">
+            <svg class="credit-emblem" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+              <path d="M3 10.5L12 4l9 6.5" />
+              <path d="M5 10v9h14v-9" />
+              <path d="M9.5 19v-5h5v5" />
+            </svg>
+            <span>CMR School, Kundapally</span>
+          </div>
+          <div class="credit-divider" aria-hidden="true"></div>
+          <a class="credit-half" href="https://oroindia.com" target="_blank" rel="noopener noreferrer">
+            <svg class="credit-emblem" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+              <circle cx="12" cy="12" r="8" />
+              <circle cx="12" cy="12" r="3" />
+            </svg>
+            <span>Powered by Oroindia.com</span>
+          </a>
+        </div>
+
+        <div class="footer-bottom">
+          <nav class="footer-nav" aria-label="Footer navigation">
+            <a href="index.html">Home</a>
+            <a href="swaps.html">Swaps</a>
+            <a href="timeline.html">Timeline</a>
+            <a href="about.html">About</a>
+          </nav>
+          <span>Saved locally in your browser · No accounts required</span>
+        </div>
+      </div>
+    </footer>
+
+    <div class="toast" role="status" aria-live="polite" data-toast></div>
+  </body>
+</html>

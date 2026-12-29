@@ -1,0 +1,192 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Daily Swaps Ledger — Plastic-Free School Guide</title>
+    <meta name="description" content="Practical school-day replacements for single-use plastics in lunchboxes, pencil cases, classrooms, and events." />
+    <meta property="og:title" content="Daily Swaps Ledger — Plastic-Free School Guide" />
+    <meta property="og:description" content="Build your personal zero-plastic school bag list with everyday swaps." />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body data-page="swaps">
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="site-brand" href="index.html">Plastic-Free Guide</a>
+
+        <nav class="site-nav" aria-label="Primary navigation">
+          <a class="nav-link" href="index.html">Home</a>
+          <a class="nav-link" href="swaps.html" aria-current="page">Swaps</a>
+          <a class="nav-link" href="timeline.html">Timeline</a>
+          <a class="nav-link" href="about.html">About</a>
+        </nav>
+
+        <div class="header-action">
+          <a class="btn btn-primary" href="index.html#pledge" data-header-pledge>Take Pledge</a>
+          <button class="mobile-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-drawer" data-menu-toggle>
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+              <path d="M4 7h16M4 12h16M4 17h16" />
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <div class="mobile-drawer" id="mobile-drawer" data-mobile-drawer>
+        <nav aria-label="Mobile navigation">
+          <a class="nav-link" href="index.html">Home</a>
+          <a class="nav-link" href="swaps.html" aria-current="page">Swaps</a>
+          <a class="nav-link" href="timeline.html">Timeline</a>
+          <a class="nav-link" href="about.html">About</a>
+        </nav>
+        <a class="btn btn-primary" href="index.html#pledge" data-header-pledge-mobile>Take Pledge</a>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="page-mast">
+        <div class="container">
+          <div class="meta-line">
+            <span>Chapter 01</span>
+            <span class="meta-sep" aria-hidden="true">·</span>
+            <span>Specimen ledger</span>
+            <span class="meta-sep" aria-hidden="true">·</span>
+            <span class="tabular">10 everyday replacements</span>
+          </div>
+          <h1 class="page-title">Swap out the short-lived stuff.</h1>
+          <p class="page-lead">
+            You rarely need to buy anything fancy. Start with what is already inside your kitchen and pencil box, then add items to your personal kit tally on the right.
+          </p>
+        </div>
+      </section>
+
+      <section class="container" aria-label="Swap filters">
+        <div class="toolbar-strip">
+          <div class="filter-tabs" role="group" aria-label="Filter swaps by area">
+            <button type="button" class="filter-tab is-active" aria-pressed="true" data-swap-filter="all">All items</button>
+            <button type="button" class="filter-tab" aria-pressed="false" data-swap-filter="lunch">Lunch &amp; Water</button>
+            <button type="button" class="filter-tab" aria-pressed="false" data-swap-filter="stationery">Stationery</button>
+            <button type="button" class="filter-tab" aria-pressed="false" data-swap-filter="events">Events &amp; Craft</button>
+            <button type="button" class="filter-tab" aria-pressed="false" data-swap-filter="packed">My kit only</button>
+          </div>
+
+          <div class="search-wrap">
+            <label class="sr-only" for="swap-search">Search swaps</label>
+            <input class="search-input" id="swap-search" type="search" placeholder="Search bottle, pen, wrapper..." data-swap-search />
+          </div>
+        </div>
+      </section>
+
+      <section class="container swaps-layout">
+        <div>
+          <div class="swap-column-heads" aria-hidden="true">
+            <span>Instead of (single-use)</span>
+            <span></span>
+            <span>Bring this instead</span>
+            <span>School kit</span>
+          </div>
+
+          <div id="swaps-list" data-swaps-list>
+            <!-- Rendered by script.js with resilient initial HTML fallback below -->
+            <div class="swap-empty">Loading the swaps ledger…</div>
+          </div>
+        </div>
+
+        <aside class="kit-panel" aria-labelledby="kit-panel-heading">
+          <h2 id="kit-panel-heading">My school kit tally</h2>
+          <p>Based on a 220-day school year. Each swap you add stays saved in this browser.</p>
+
+          <div class="kit-metrics">
+            <div class="kit-metric">
+              <span class="kit-metric-num" data-kit-count>0</span>
+              <span class="kit-metric-label">Swaps packed</span>
+            </div>
+            <div class="kit-metric">
+              <span class="kit-metric-num" data-kit-saved>0</span>
+              <span class="kit-metric-label">Items spared / yr</span>
+            </div>
+          </div>
+
+          <ul class="kit-list" data-kit-list>
+            <li><span>No swaps added yet. Pick any row to begin.</span></li>
+          </ul>
+
+          <div class="kit-actions">
+            <button class="btn btn-ink" type="button" data-print-page>Print my kit list</button>
+            <button class="btn btn-quiet" type="button" data-clear-kit>Clear kit</button>
+          </div>
+        </aside>
+      </section>
+
+      <section class="swaps-gallery" aria-label="Reference photographs">
+        <div class="container gallery-split">
+          <figure>
+            <div class="figure-frame" data-image-frame>
+              <img src="images/swap-canteen.jpg" alt="Stainless steel tiffin box open with chapati and fresh fruit slices beside a steel tumbler and folded green cloth napkin." referrerpolicy="no-referrer" />
+              <div class="figure-fallback">
+                <span>Lunch &amp; Water — Steel tiffin setup</span>
+              </div>
+            </div>
+            <figcaption class="figure-caption">
+              <span>Fig. 1 — Lunchroom essentials: steel tiffin, tumbler, cloth napkin.</span>
+              <span>Zero foil wrap</span>
+            </figcaption>
+          </figure>
+
+          <figure>
+            <div class="figure-frame" data-image-frame>
+              <img src="images/swap-classroom.jpg" alt="Sewn kraft-paper notebook, wooden ruler, sharpened cedar pencils, metal sharpener, refillable ink pen, and natural jute pouch on pale paper." referrerpolicy="no-referrer" />
+              <div class="figure-fallback">
+                <span>Stationery — Refillable desk kit</span>
+              </div>
+            </div>
+            <figcaption class="figure-caption">
+              <span>Fig. 2 — Desk essentials: stitched notebook, wood ruler, ink pen, jute pouch.</span>
+              <span>Built to last</span>
+            </figcaption>
+          </figure>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <p class="footer-credit-title">Plastic-Free School Guide — Equal partnership credit</p>
+        <div class="credit-bar" role="group" aria-label="Footer project credits">
+          <div class="credit-half">
+            <svg class="credit-emblem" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+              <path d="M3 10.5L12 4l9 6.5" />
+              <path d="M5 10v9h14v-9" />
+              <path d="M9.5 19v-5h5v5" />
+            </svg>
+            <span>CMR School, Kundapally</span>
+          </div>
+          <div class="credit-divider" aria-hidden="true"></div>
+          <a class="credit-half" href="https://oroindia.com" target="_blank" rel="noopener noreferrer">
+            <svg class="credit-emblem" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+              <circle cx="12" cy="12" r="8" />
+              <circle cx="12" cy="12" r="3" />
+            </svg>
+            <span>Powered by Oroindia.com</span>
+          </a>
+        </div>
+
+        <div class="footer-bottom">
+          <nav class="footer-nav" aria-label="Footer navigation">
+            <a href="index.html">Home</a>
+            <a href="swaps.html">Swaps</a>
+            <a href="timeline.html">Timeline</a>
+            <a href="about.html">About</a>
+          </nav>
+          <span>Saved locally in your browser · No accounts required</span>
+        </div>
+      </div>
+    </footer>
+
+    <div class="toast" role="status" aria-live="polite" data-toast></div>
+  </body>
+</html>
